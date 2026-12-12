@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T17:10:21.039673+00:00",
+  "generatedAt": "2026-12-12T08:45:08.332460+00:00",
   "location": {
     "name": "Brûlain",
     "latitude": 46.2006,
@@ -14,7 +14,7 @@
   "weather": {
     "latitude": 46.199364,
     "longitude": -0.3190677,
-    "generationtime_ms": 0.3819465637207031,
+    "generationtime_ms": 0.3662109375,
     "utc_offset_seconds": 3600,
     "timezone": "Europe/Paris",
     "timezone_abbreviation": "GMT+1",
@@ -30,14 +30,14 @@
       "surface_pressure": "hPa"
     },
     "current": {
-      "time": "2026-12-11T18:00",
+      "time": "2026-12-12T09:45",
       "interval": 900,
-      "temperature_2m": 9.8,
-      "relative_humidity_2m": 89,
+      "temperature_2m": 4.7,
+      "relative_humidity_2m": 100,
       "precipitation": 0.0,
-      "wind_speed_10m": 8.5,
-      "wind_gusts_10m": 13.3,
-      "surface_pressure": 1014.9
+      "wind_speed_10m": 4.4,
+      "wind_gusts_10m": 7.2,
+      "surface_pressure": 1017.8
     }
   },
   "alerts": [],
