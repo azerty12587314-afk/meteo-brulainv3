@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:25:07.663277+00:00",
+  "generatedAt": "2026-12-16T16:27:36.406521+00:00",
   "source": {
     "name": "Open-Meteo Historical Weather API",
     "model": "best_match",
@@ -24,14 +24,14 @@
       },
       {
         "month": 2,
-        "temperatureMean": 6.0,
+        "temperatureMean": 6.1,
         "temperatureMax": 9.8,
         "temperatureMin": 2.6,
         "precipitation": 63.7
       },
       {
         "month": 3,
-        "temperatureMean": 8.8,
+        "temperatureMean": 8.9,
         "temperatureMax": 13.1,
         "temperatureMin": 4.8,
         "precipitation": 64.7
@@ -45,7 +45,7 @@
       },
       {
         "month": 5,
-        "temperatureMean": 14.9,
+        "temperatureMean": 15.0,
         "temperatureMax": 19.4,
         "temperatureMin": 10.3,
         "precipitation": 72.4
@@ -68,7 +68,7 @@
         "month": 8,
         "temperatureMean": 20.4,
         "temperatureMax": 25.3,
-        "temperatureMin": 15.5,
+        "temperatureMin": 15.6,
         "precipitation": 49.6
       },
       {
@@ -81,7 +81,7 @@
       {
         "month": 10,
         "temperatureMean": 13.7,
-        "temperatureMax": 17.6,
+        "temperatureMax": 17.7,
         "temperatureMin": 10.3,
         "precipitation": 80.7
       },
@@ -104,97 +104,97 @@
   "currentYear": {
     "year": 2026,
     "daysAvailable": 343,
-    "temperatureMean": 15.4,
+    "temperatureMean": 15.5,
     "precipitation": 765.6,
-    "sunshineHours": 3246.6,
-    "evapotranspiration": 1069.4,
-    "frostDays": 10,
+    "sunshineHours": 3190.1,
+    "evapotranspiration": 1071.5,
+    "frostDays": 9,
     "hotDays": 53,
     "tropicalNights": 25,
-    "heatingDegreeDays": 1574.0,
+    "heatingDegreeDays": 1556.0,
     "monthly": [
       {
         "month": 1,
-        "temperatureMean": 5.6,
+        "temperatureMean": 5.7,
         "temperatureMax": 8.9,
-        "temperatureMin": 2.7,
+        "temperatureMin": 2.8,
         "precipitation": 119.4
       },
       {
         "month": 2,
-        "temperatureMean": 9.6,
-        "temperatureMax": 13.0,
+        "temperatureMean": 9.7,
+        "temperatureMax": 13.1,
         "temperatureMin": 6.6,
         "precipitation": 160.2
       },
       {
         "month": 3,
-        "temperatureMean": 10.0,
-        "temperatureMax": 15.0,
-        "temperatureMin": 5.5,
+        "temperatureMean": 10.1,
+        "temperatureMax": 15.1,
+        "temperatureMin": 5.6,
         "precipitation": 41.7
       },
       {
         "month": 4,
-        "temperatureMean": 14.3,
-        "temperatureMax": 19.7,
-        "temperatureMin": 8.9,
+        "temperatureMean": 14.4,
+        "temperatureMax": 19.8,
+        "temperatureMin": 9.0,
         "precipitation": 12.0
       },
       {
         "month": 5,
         "temperatureMean": 17.4,
         "temperatureMax": 22.2,
-        "temperatureMin": 12.5,
+        "temperatureMin": 12.6,
         "precipitation": 77.4
       },
       {
         "month": 6,
-        "temperatureMean": 22.3,
+        "temperatureMean": 22.4,
         "temperatureMax": 27.8,
-        "temperatureMin": 16.6,
+        "temperatureMin": 16.7,
         "precipitation": 30.2
       },
       {
         "month": 7,
-        "temperatureMean": 25.1,
-        "temperatureMax": 31.0,
-        "temperatureMin": 19.0,
+        "temperatureMean": 25.2,
+        "temperatureMax": 31.1,
+        "temperatureMin": 19.1,
         "precipitation": 24.5
       },
       {
         "month": 8,
-        "temperatureMean": 23.3,
-        "temperatureMax": 29.0,
+        "temperatureMean": 23.4,
+        "temperatureMax": 29.1,
         "temperatureMin": 18.2,
         "precipitation": 65.1
       },
       {
         "month": 9,
-        "temperatureMean": 20.1,
-        "temperatureMax": 26.2,
-        "temperatureMin": 14.4,
+        "temperatureMean": 20.2,
+        "temperatureMax": 26.3,
+        "temperatureMin": 14.5,
         "precipitation": 21.4
       },
       {
         "month": 10,
-        "temperatureMean": 14.3,
+        "temperatureMean": 14.4,
         "temperatureMax": 18.6,
-        "temperatureMin": 10.3,
+        "temperatureMin": 10.4,
         "precipitation": 67.7
       },
       {
         "month": 11,
-        "temperatureMean": 9.8,
+        "temperatureMean": 9.9,
         "temperatureMax": 13.3,
-        "temperatureMin": 6.8,
+        "temperatureMin": 6.9,
         "precipitation": 145.1
       },
       {
         "month": 12,
-        "temperatureMean": 5.4,
-        "temperatureMax": 7.9,
-        "temperatureMin": 3.3,
+        "temperatureMean": 5.5,
+        "temperatureMax": 8.0,
+        "temperatureMin": 3.4,
         "precipitation": 0.9
       }
     ]
@@ -205,7 +205,7 @@
       "daysAvailable": 366,
       "temperatureMean": 13.0,
       "precipitation": 784.6,
-      "sunshineHours": 3101.6,
+      "sunshineHours": 3052.1,
       "evapotranspiration": 870.0,
       "frostDays": 13,
       "hotDays": 16,
@@ -301,97 +301,97 @@
     {
       "year": 2017,
       "daysAvailable": 365,
-      "temperatureMean": 12.9,
+      "temperatureMean": 13.0,
       "precipitation": 662.7,
-      "sunshineHours": 3026.4,
-      "evapotranspiration": 915.8,
+      "sunshineHours": 2975.2,
+      "evapotranspiration": 917.9,
       "frostDays": 33,
       "hotDays": 17,
-      "tropicalNights": 6,
-      "heatingDegreeDays": 2148.0,
+      "tropicalNights": 8,
+      "heatingDegreeDays": 2127.0,
       "monthly": [
         {
           "month": 1,
           "temperatureMean": 3.4,
-          "temperatureMax": 7.3,
+          "temperatureMax": 7.4,
           "temperatureMin": 0.2,
           "precipitation": 33.0
         },
         {
           "month": 2,
-          "temperatureMean": 7.8,
-          "temperatureMax": 11.5,
-          "temperatureMin": 4.3,
+          "temperatureMean": 7.9,
+          "temperatureMax": 11.6,
+          "temperatureMin": 4.4,
           "precipitation": 71.7
         },
         {
           "month": 3,
-          "temperatureMean": 10.5,
+          "temperatureMean": 10.6,
           "temperatureMax": 14.4,
-          "temperatureMin": 6.5,
+          "temperatureMin": 6.6,
           "precipitation": 82.4
         },
         {
           "month": 4,
-          "temperatureMean": 11.2,
+          "temperatureMean": 11.3,
           "temperatureMax": 16.5,
-          "temperatureMin": 6.0,
+          "temperatureMin": 6.1,
           "precipitation": 23.3
         },
         {
           "month": 5,
-          "temperatureMean": 16.2,
-          "temperatureMax": 21.2,
+          "temperatureMean": 16.3,
+          "temperatureMax": 21.3,
           "temperatureMin": 11.3,
           "precipitation": 85.9
         },
         {
           "month": 6,
           "temperatureMean": 20.5,
-          "temperatureMax": 25.5,
-          "temperatureMin": 15.2,
+          "temperatureMax": 25.6,
+          "temperatureMin": 15.3,
           "precipitation": 57.2
         },
         {
           "month": 7,
-          "temperatureMean": 20.6,
-          "temperatureMax": 25.3,
-          "temperatureMin": 16.0,
+          "temperatureMean": 20.7,
+          "temperatureMax": 25.4,
+          "temperatureMin": 16.1,
           "precipitation": 49.5
         },
         {
           "month": 8,
-          "temperatureMean": 20.3,
+          "temperatureMean": 20.4,
           "temperatureMax": 25.7,
-          "temperatureMin": 14.9,
+          "temperatureMin": 15.0,
           "precipitation": 28.3
         },
         {
           "month": 9,
-          "temperatureMean": 15.8,
-          "temperatureMax": 20.3,
-          "temperatureMin": 11.6,
+          "temperatureMean": 15.9,
+          "temperatureMax": 20.4,
+          "temperatureMin": 11.7,
           "precipitation": 69.9
         },
         {
           "month": 10,
-          "temperatureMean": 14.8,
-          "temperatureMax": 19.2,
-          "temperatureMin": 10.9,
+          "temperatureMean": 14.9,
+          "temperatureMax": 19.3,
+          "temperatureMin": 11.0,
           "precipitation": 16.5
         },
         {
           "month": 11,
-          "temperatureMean": 8.1,
+          "temperatureMean": 8.2,
           "temperatureMax": 12.4,
-          "temperatureMin": 4.5,
+          "temperatureMin": 4.6,
           "precipitation": 31.3
         },
         {
           "month": 12,
-          "temperatureMean": 5.6,
-          "temperatureMax": 8.7,
-          "temperatureMin": 2.2,
+          "temperatureMean": 5.7,
+          "temperatureMax": 8.8,
+          "temperatureMin": 2.3,
           "precipitation": 113.7
         }
       ]
@@ -399,95 +399,95 @@
     {
       "year": 2018,
       "daysAvailable": 365,
-      "temperatureMean": 13.6,
+      "temperatureMean": 13.7,
       "precipitation": 1021.0,
-      "sunshineHours": 3060.5,
-      "evapotranspiration": 963.9,
+      "sunshineHours": 3020.0,
+      "evapotranspiration": 966.1,
       "frostDays": 26,
       "hotDays": 22,
       "tropicalNights": 5,
-      "heatingDegreeDays": 1998.0,
+      "heatingDegreeDays": 1979.0,
       "monthly": [
         {
           "month": 1,
-          "temperatureMean": 8.3,
+          "temperatureMean": 8.4,
           "temperatureMax": 10.7,
-          "temperatureMin": 5.5,
+          "temperatureMin": 5.6,
           "precipitation": 147.7
         },
         {
           "month": 2,
-          "temperatureMean": 3.0,
-          "temperatureMax": 6.6,
-          "temperatureMin": -0.6,
+          "temperatureMean": 3.1,
+          "temperatureMax": 6.7,
+          "temperatureMin": -0.5,
           "precipitation": 60.2
         },
         {
           "month": 3,
-          "temperatureMean": 7.8,
-          "temperatureMax": 11.5,
-          "temperatureMin": 4.4,
+          "temperatureMean": 7.9,
+          "temperatureMax": 11.6,
+          "temperatureMin": 4.5,
           "precipitation": 146.7
         },
         {
           "month": 4,
           "temperatureMean": 12.7,
           "temperatureMax": 17.5,
-          "temperatureMin": 8.4,
+          "temperatureMin": 8.5,
           "precipitation": 75.2
         },
         {
           "month": 5,
           "temperatureMean": 15.7,
-          "temperatureMax": 20.5,
-          "temperatureMin": 11.0,
+          "temperatureMax": 20.6,
+          "temperatureMin": 11.1,
           "precipitation": 46.0
         },
         {
           "month": 6,
-          "temperatureMean": 19.6,
-          "temperatureMax": 24.0,
+          "temperatureMean": 19.7,
+          "temperatureMax": 24.1,
           "temperatureMin": 15.2,
           "precipitation": 99.0
         },
         {
           "month": 7,
-          "temperatureMean": 22.6,
-          "temperatureMax": 27.8,
-          "temperatureMin": 17.4,
+          "temperatureMean": 22.7,
+          "temperatureMax": 27.9,
+          "temperatureMin": 17.5,
           "precipitation": 27.5
         },
         {
           "month": 8,
-          "temperatureMean": 22.1,
-          "temperatureMax": 27.7,
-          "temperatureMin": 16.4,
+          "temperatureMean": 22.2,
+          "temperatureMax": 27.8,
+          "temperatureMin": 16.5,
           "precipitation": 22.6
         },
         {
           "month": 9,
           "temperatureMean": 19.0,
-          "temperatureMax": 24.8,
-          "temperatureMin": 12.9,
+          "temperatureMax": 24.9,
+          "temperatureMin": 13.0,
           "precipitation": 30.2
         },
         {
           "month": 10,
           "temperatureMean": 14.3,
           "temperatureMax": 19.1,
-          "temperatureMin": 10.2,
+          "temperatureMin": 10.3,
           "precipitation": 60.2
         },
         {
           "month": 11,
-          "temperatureMean": 9.1,
-          "temperatureMax": 12.5,
-          "temperatureMin": 6.3,
+          "temperatureMean": 9.2,
+          "temperatureMax": 12.6,
+          "temperatureMin": 6.4,
           "precipitation": 145.9
         },
         {
           "month": 12,
-          "temperatureMean": 8.3,
+          "temperatureMean": 8.4,
           "temperatureMax": 11.0,
           "temperatureMin": 5.6,
           "precipitation": 159.8
@@ -499,95 +499,95 @@
       "daysAvailable": 365,
       "temperatureMean": 13.3,
       "precipitation": 993.2,
-      "sunshineHours": 3074.0,
-      "evapotranspiration": 942.5,
+      "sunshineHours": 3035.8,
+      "evapotranspiration": 944.6,
       "frostDays": 11,
-      "hotDays": 17,
+      "hotDays": 19,
       "tropicalNights": 7,
-      "heatingDegreeDays": 2058.0,
+      "heatingDegreeDays": 2035.0,
       "monthly": [
         {
           "month": 1,
-          "temperatureMean": 4.7,
-          "temperatureMax": 7.7,
-          "temperatureMin": 1.7,
+          "temperatureMean": 4.8,
+          "temperatureMax": 7.8,
+          "temperatureMin": 1.8,
           "precipitation": 54.5
         },
         {
           "month": 2,
           "temperatureMean": 8.1,
-          "temperatureMax": 13.1,
-          "temperatureMin": 4.1,
+          "temperatureMax": 13.2,
+          "temperatureMin": 4.2,
           "precipitation": 36.8
         },
         {
           "month": 3,
-          "temperatureMean": 9.6,
-          "temperatureMax": 13.8,
-          "temperatureMin": 5.5,
+          "temperatureMean": 9.7,
+          "temperatureMax": 13.9,
+          "temperatureMin": 5.6,
           "precipitation": 61.8
         },
         {
           "month": 4,
-          "temperatureMean": 11.3,
-          "temperatureMax": 15.8,
-          "temperatureMin": 7.0,
+          "temperatureMean": 11.4,
+          "temperatureMax": 15.9,
+          "temperatureMin": 7.1,
           "precipitation": 77.3
         },
         {
           "month": 5,
-          "temperatureMean": 13.5,
-          "temperatureMax": 17.9,
-          "temperatureMin": 9.1,
+          "temperatureMean": 13.6,
+          "temperatureMax": 18.0,
+          "temperatureMin": 9.2,
           "precipitation": 72.4
         },
         {
           "month": 6,
-          "temperatureMean": 18.8,
-          "temperatureMax": 23.7,
-          "temperatureMin": 14.0,
+          "temperatureMean": 18.9,
+          "temperatureMax": 23.8,
+          "temperatureMin": 14.1,
           "precipitation": 64.2
         },
         {
           "month": 7,
-          "temperatureMean": 22.4,
+          "temperatureMean": 22.5,
           "temperatureMax": 27.6,
-          "temperatureMin": 17.1,
+          "temperatureMin": 17.2,
           "precipitation": 34.7
         },
         {
           "month": 8,
-          "temperatureMean": 20.5,
-          "temperatureMax": 25.8,
-          "temperatureMin": 14.9,
+          "temperatureMean": 20.6,
+          "temperatureMax": 25.9,
+          "temperatureMin": 15.0,
           "precipitation": 28.7
         },
         {
           "month": 9,
-          "temperatureMean": 18.2,
+          "temperatureMean": 18.3,
           "temperatureMax": 23.3,
-          "temperatureMin": 13.5,
+          "temperatureMin": 13.6,
           "precipitation": 72.1
         },
         {
           "month": 10,
           "temperatureMean": 14.5,
           "temperatureMax": 18.0,
-          "temperatureMin": 11.5,
+          "temperatureMin": 11.6,
           "precipitation": 149.0
         },
         {
           "month": 11,
-          "temperatureMean": 8.5,
-          "temperatureMax": 11.4,
-          "temperatureMin": 5.7,
+          "temperatureMean": 8.6,
+          "temperatureMax": 11.5,
+          "temperatureMin": 5.8,
           "precipitation": 213.1
         },
         {
           "month": 12,
           "temperatureMean": 8.6,
-          "temperatureMax": 11.4,
-          "temperatureMin": 5.8,
+          "temperatureMax": 11.5,
+          "temperatureMin": 5.9,
           "precipitation": 128.6
         }
       ]
@@ -597,31 +597,31 @@
       "daysAvailable": 366,
       "temperatureMean": 13.8,
       "precipitation": 1050.4,
-      "sunshineHours": 3042.7,
-      "evapotranspiration": 940.8,
-      "frostDays": 5,
+      "sunshineHours": 3007.5,
+      "evapotranspiration": 942.7,
+      "frostDays": 4,
       "hotDays": 15,
       "tropicalNights": 6,
-      "heatingDegreeDays": 1853.0,
+      "heatingDegreeDays": 1833.0,
       "monthly": [
         {
           "month": 1,
-          "temperatureMean": 7.7,
+          "temperatureMean": 7.8,
           "temperatureMax": 10.5,
-          "temperatureMin": 5.2,
+          "temperatureMin": 5.3,
           "precipitation": 105.3
         },
         {
           "month": 2,
-          "temperatureMean": 9.2,
-          "temperatureMax": 12.4,
-          "temperatureMin": 6.0,
+          "temperatureMean": 9.3,
+          "temperatureMax": 12.5,
+          "temperatureMin": 6.1,
           "precipitation": 95.4
         },
         {
           "month": 3,
-          "temperatureMean": 9.4,
-          "temperatureMax": 13.3,
+          "temperatureMean": 9.5,
+          "temperatureMax": 13.4,
           "temperatureMin": 5.6,
           "precipitation": 119.3
         },
@@ -629,63 +629,63 @@
           "month": 4,
           "temperatureMean": 14.2,
           "temperatureMax": 19.1,
-          "temperatureMin": 9.8,
+          "temperatureMin": 9.9,
           "precipitation": 100.8
         },
         {
           "month": 5,
-          "temperatureMean": 16.6,
+          "temperatureMean": 16.7,
           "temperatureMax": 21.4,
-          "temperatureMin": 11.8,
+          "temperatureMin": 11.9,
           "precipitation": 100.2
         },
         {
           "month": 6,
           "temperatureMean": 17.1,
-          "temperatureMax": 21.1,
-          "temperatureMin": 12.8,
+          "temperatureMax": 21.2,
+          "temperatureMin": 12.9,
           "precipitation": 98.1
         },
         {
           "month": 7,
-          "temperatureMean": 20.9,
-          "temperatureMax": 26.0,
-          "temperatureMin": 15.5,
+          "temperatureMean": 21.0,
+          "temperatureMax": 26.1,
+          "temperatureMin": 15.6,
           "precipitation": 7.4
         },
         {
           "month": 8,
-          "temperatureMean": 21.0,
-          "temperatureMax": 26.1,
-          "temperatureMin": 16.1,
+          "temperatureMean": 21.1,
+          "temperatureMax": 26.2,
+          "temperatureMin": 16.2,
           "precipitation": 39.9
         },
         {
           "month": 9,
           "temperatureMean": 18.6,
-          "temperatureMax": 23.8,
-          "temperatureMin": 13.6,
+          "temperatureMax": 23.9,
+          "temperatureMin": 13.7,
           "precipitation": 36.6
         },
         {
           "month": 10,
-          "temperatureMean": 12.7,
+          "temperatureMean": 12.8,
           "temperatureMax": 15.8,
-          "temperatureMin": 9.9,
+          "temperatureMin": 10.0,
           "precipitation": 156.8
         },
         {
           "month": 11,
           "temperatureMean": 10.5,
           "temperatureMax": 14.6,
-          "temperatureMin": 7.2,
+          "temperatureMin": 7.3,
           "precipitation": 34.5
         },
         {
           "month": 12,
-          "temperatureMean": 7.1,
-          "temperatureMax": 9.7,
-          "temperatureMin": 4.3,
+          "temperatureMean": 7.2,
+          "temperatureMax": 9.8,
+          "temperatureMin": 4.4,
           "precipitation": 156.1
         }
       ]
@@ -693,20 +693,20 @@
     {
       "year": 2021,
       "daysAvailable": 365,
-      "temperatureMean": 12.4,
+      "temperatureMean": 12.5,
       "precipitation": 860.8,
-      "sunshineHours": 3127.5,
-      "evapotranspiration": 885.7,
-      "frostDays": 34,
+      "sunshineHours": 3087.7,
+      "evapotranspiration": 887.6,
+      "frostDays": 33,
       "hotDays": 9,
       "tropicalNights": 1,
-      "heatingDegreeDays": 2234.0,
+      "heatingDegreeDays": 2212.0,
       "monthly": [
         {
           "month": 1,
-          "temperatureMean": 4.8,
+          "temperatureMean": 4.9,
           "temperatureMax": 7.7,
-          "temperatureMin": 1.7,
+          "temperatureMin": 1.8,
           "precipitation": 115.7
         },
         {
@@ -718,72 +718,72 @@
         },
         {
           "month": 3,
-          "temperatureMean": 8.6,
-          "temperatureMax": 13.2,
+          "temperatureMean": 8.7,
+          "temperatureMax": 13.3,
           "temperatureMin": 4.1,
           "precipitation": 22.6
         },
         {
           "month": 4,
-          "temperatureMean": 11.2,
-          "temperatureMax": 16.1,
-          "temperatureMin": 6.0,
+          "temperatureMean": 11.3,
+          "temperatureMax": 16.2,
+          "temperatureMin": 6.1,
           "precipitation": 19.7
         },
         {
           "month": 5,
           "temperatureMean": 13.2,
-          "temperatureMax": 17.3,
-          "temperatureMin": 9.0,
+          "temperatureMax": 17.4,
+          "temperatureMin": 9.1,
           "precipitation": 110.2
         },
         {
           "month": 6,
-          "temperatureMean": 19.3,
-          "temperatureMax": 23.6,
-          "temperatureMin": 14.6,
+          "temperatureMean": 19.4,
+          "temperatureMax": 23.7,
+          "temperatureMin": 14.7,
           "precipitation": 144.9
         },
         {
           "month": 7,
-          "temperatureMean": 19.3,
+          "temperatureMean": 19.4,
           "temperatureMax": 23.8,
-          "temperatureMin": 15.0,
+          "temperatureMin": 15.1,
           "precipitation": 58.9
         },
         {
           "month": 8,
           "temperatureMean": 19.0,
-          "temperatureMax": 23.0,
-          "temperatureMin": 14.8,
+          "temperatureMax": 23.1,
+          "temperatureMin": 14.9,
           "precipitation": 28.3
         },
         {
           "month": 9,
-          "temperatureMean": 18.7,
+          "temperatureMean": 18.8,
           "temperatureMax": 23.7,
-          "temperatureMin": 14.1,
+          "temperatureMin": 14.2,
           "precipitation": 32.2
         },
         {
           "month": 10,
-          "temperatureMean": 12.8,
-          "temperatureMax": 17.7,
-          "temperatureMin": 8.6,
+          "temperatureMean": 12.9,
+          "temperatureMax": 17.8,
+          "temperatureMin": 8.7,
           "precipitation": 61.3
         },
         {
           "month": 11,
           "temperatureMean": 6.8,
-          "temperatureMax": 10.3,
-          "temperatureMin": 3.5,
+          "temperatureMax": 10.4,
+          "temperatureMin": 3.6,
           "precipitation": 24.0
         },
         {
           "month": 12,
           "temperatureMean": 6.9,
-          "temperatureMax": 10.3,
-          "temperatureMin": 3.8,
+          "temperatureMax": 10.4,
+          "temperatureMin": 3.9,
           "precipitation": 137.3
         }
       ]
@@ -791,20 +791,20 @@
     {
       "year": 2022,
       "daysAvailable": 365,
-      "temperatureMean": 14.2,
+      "temperatureMean": 14.3,
       "precipitation": 762.0,
-      "sunshineHours": 3146.3,
-      "evapotranspiration": 1057.0,
+      "sunshineHours": 3104.2,
+      "evapotranspiration": 1059.3,
       "frostDays": 27,
-      "hotDays": 34,
-      "tropicalNights": 10,
-      "heatingDegreeDays": 1854.0,
+      "hotDays": 35,
+      "tropicalNights": 11,
+      "heatingDegreeDays": 1835.0,
       "monthly": [
         {
           "month": 1,
           "temperatureMean": 4.8,
-          "temperatureMax": 7.9,
-          "temperatureMin": 1.9,
+          "temperatureMax": 8.0,
+          "temperatureMin": 2.0,
           "precipitation": 46.6
         },
         {
@@ -816,70 +816,70 @@
         },
         {
           "month": 3,
-          "temperatureMean": 10.3,
+          "temperatureMean": 10.4,
           "temperatureMax": 15.0,
-          "temperatureMin": 6.2,
+          "temperatureMin": 6.3,
           "precipitation": 50.4
         },
         {
           "month": 4,
           "temperatureMean": 11.8,
           "temperatureMax": 16.4,
-          "temperatureMin": 7.2,
+          "temperatureMin": 7.3,
           "precipitation": 76.0
         },
         {
           "month": 5,
-          "temperatureMean": 17.5,
-          "temperatureMax": 23.0,
-          "temperatureMin": 11.9,
+          "temperatureMean": 17.6,
+          "temperatureMax": 23.1,
+          "temperatureMin": 12.0,
           "precipitation": 32.3
         },
         {
           "month": 6,
-          "temperatureMean": 20.2,
-          "temperatureMax": 25.2,
-          "temperatureMin": 14.9,
+          "temperatureMean": 20.3,
+          "temperatureMax": 25.3,
+          "temperatureMin": 15.0,
           "precipitation": 92.2
         },
         {
           "month": 7,
-          "temperatureMean": 22.5,
-          "temperatureMax": 28.5,
-          "temperatureMin": 16.3,
+          "temperatureMean": 22.6,
+          "temperatureMax": 28.6,
+          "temperatureMin": 16.4,
           "precipitation": 26.5
         },
         {
           "month": 8,
-          "temperatureMean": 23.6,
-          "temperatureMax": 29.4,
-          "temperatureMin": 18.1,
+          "temperatureMean": 23.7,
+          "temperatureMax": 29.5,
+          "temperatureMin": 18.2,
           "precipitation": 27.1
         },
         {
           "month": 9,
-          "temperatureMean": 17.6,
+          "temperatureMean": 17.7,
           "temperatureMax": 23.2,
-          "temperatureMin": 12.7,
+          "temperatureMin": 12.8,
           "precipitation": 61.4
         },
         {
           "month": 10,
-          "temperatureMean": 17.1,
+          "temperatureMean": 17.2,
           "temperatureMax": 21.5,
-          "temperatureMin": 13.5,
+          "temperatureMin": 13.6,
           "precipitation": 94.8
         },
         {
           "month": 11,
-          "temperatureMean": 10.7,
-          "temperatureMax": 14.2,
-          "temperatureMin": 7.5,
+          "temperatureMean": 10.8,
+          "temperatureMax": 14.3,
+          "temperatureMin": 7.6,
           "precipitation": 94.5
         },
         {
           "month": 12,
-          "temperatureMean": 6.5,
+          "temperatureMean": 6.6,
           "temperatureMax": 9.2,
           "temperatureMin": 3.9,
           "precipitation": 115.8
@@ -889,32 +889,32 @@
     {
       "year": 2023,
       "daysAvailable": 365,
-      "temperatureMean": 13.8,
+      "temperatureMean": 13.9,
       "precipitation": 1318.2,
-      "sunshineHours": 3067.7,
-      "evapotranspiration": 937.5,
+      "sunshineHours": 3026.7,
+      "evapotranspiration": 939.5,
       "frostDays": 26,
       "hotDays": 17,
-      "tropicalNights": 9,
-      "heatingDegreeDays": 1909.0,
+      "tropicalNights": 10,
+      "heatingDegreeDays": 1890.0,
       "monthly": [
         {
           "month": 1,
-          "temperatureMean": 6.2,
-          "temperatureMax": 8.7,
-          "temperatureMin": 3.5,
+          "temperatureMean": 6.3,
+          "temperatureMax": 8.8,
+          "temperatureMin": 3.6,
           "precipitation": 140.3
         },
         {
           "month": 2,
-          "temperatureMean": 5.9,
-          "temperatureMax": 10.5,
-          "temperatureMin": 2.3,
+          "temperatureMean": 6.0,
+          "temperatureMax": 10.6,
+          "temperatureMin": 2.4,
           "precipitation": 43.7
         },
         {
           "month": 3,
-          "temperatureMean": 9.4,
+          "temperatureMean": 9.5,
           "temperatureMax": 13.4,
           "temperatureMin": 5.7,
           "precipitation": 162.9
@@ -922,64 +922,64 @@
         {
           "month": 4,
           "temperatureMean": 11.4,
-          "temperatureMax": 15.7,
-          "temperatureMin": 6.9,
+          "temperatureMax": 15.8,
+          "temperatureMin": 7.0,
           "precipitation": 80.5
         },
         {
           "month": 5,
-          "temperatureMean": 15.8,
-          "temperatureMax": 20.6,
-          "temperatureMin": 10.9,
+          "temperatureMean": 15.9,
+          "temperatureMax": 20.7,
+          "temperatureMin": 11.0,
           "precipitation": 50.7
         },
         {
           "month": 6,
-          "temperatureMean": 21.1,
+          "temperatureMean": 21.2,
           "temperatureMax": 26.5,
-          "temperatureMin": 16.0,
+          "temperatureMin": 16.1,
           "precipitation": 100.5
         },
         {
           "month": 7,
-          "temperatureMean": 19.9,
+          "temperatureMean": 20.0,
           "temperatureMax": 24.9,
           "temperatureMin": 15.0,
           "precipitation": 60.6
         },
         {
           "month": 8,
-          "temperatureMean": 20.7,
-          "temperatureMax": 25.7,
-          "temperatureMin": 15.8,
+          "temperatureMean": 20.8,
+          "temperatureMax": 25.8,
+          "temperatureMin": 15.9,
           "precipitation": 46.8
         },
         {
           "month": 9,
-          "temperatureMean": 20.8,
-          "temperatureMax": 26.2,
-          "temperatureMin": 16.0,
+          "temperatureMean": 20.9,
+          "temperatureMax": 26.3,
+          "temperatureMin": 16.1,
           "precipitation": 82.3
         },
         {
           "month": 10,
-          "temperatureMean": 15.8,
-          "temperatureMax": 20.5,
-          "temperatureMin": 11.7,
+          "temperatureMean": 15.9,
+          "temperatureMax": 20.6,
+          "temperatureMin": 11.8,
           "precipitation": 192.5
         },
         {
           "month": 11,
-          "temperatureMean": 10.1,
-          "temperatureMax": 12.8,
+          "temperatureMean": 10.2,
+          "temperatureMax": 12.9,
           "temperatureMin": 7.1,
           "precipitation": 193.6
         },
         {
           "month": 12,
-          "temperatureMean": 7.9,
-          "temperatureMax": 10.7,
-          "temperatureMin": 5.1,
+          "temperatureMean": 8.0,
+          "temperatureMax": 10.8,
+          "temperatureMin": 5.2,
           "precipitation": 163.8
         }
       ]
@@ -987,97 +987,97 @@
     {
       "year": 2024,
       "daysAvailable": 366,
-      "temperatureMean": 13.1,
+      "temperatureMean": 13.2,
       "precipitation": 1193.4,
-      "sunshineHours": 2837.5,
-      "evapotranspiration": 827.8,
-      "frostDays": 17,
+      "sunshineHours": 2796.6,
+      "evapotranspiration": 829.7,
+      "frostDays": 13,
       "hotDays": 7,
       "tropicalNights": 5,
-      "heatingDegreeDays": 1997.0,
+      "heatingDegreeDays": 1974.0,
       "monthly": [
         {
           "month": 1,
           "temperatureMean": 6.3,
-          "temperatureMax": 9.6,
-          "temperatureMin": 3.3,
+          "temperatureMax": 9.7,
+          "temperatureMin": 3.4,
           "precipitation": 82.6
         },
         {
           "month": 2,
-          "temperatureMean": 9.0,
-          "temperatureMax": 12.1,
+          "temperatureMean": 9.1,
+          "temperatureMax": 12.2,
           "temperatureMin": 5.7,
           "precipitation": 157.5
         },
         {
           "month": 3,
-          "temperatureMean": 9.6,
-          "temperatureMax": 13.7,
-          "temperatureMin": 6.0,
+          "temperatureMean": 9.7,
+          "temperatureMax": 13.8,
+          "temperatureMin": 6.1,
           "precipitation": 143.2
         },
         {
           "month": 4,
           "temperatureMean": 11.8,
-          "temperatureMax": 16.1,
-          "temperatureMin": 7.5,
+          "temperatureMax": 16.2,
+          "temperatureMin": 7.6,
           "precipitation": 91.8
         },
         {
           "month": 5,
           "temperatureMean": 14.1,
-          "temperatureMax": 18.2,
-          "temperatureMin": 10.0,
+          "temperatureMax": 18.3,
+          "temperatureMin": 10.1,
           "precipitation": 154.4
         },
         {
           "month": 6,
-          "temperatureMean": 17.8,
+          "temperatureMean": 17.9,
           "temperatureMax": 22.4,
-          "temperatureMin": 13.3,
+          "temperatureMin": 13.4,
           "precipitation": 97.1
         },
         {
           "month": 7,
-          "temperatureMean": 20.2,
+          "temperatureMean": 20.3,
           "temperatureMax": 25.3,
           "temperatureMin": 15.2,
           "precipitation": 21.2
         },
         {
           "month": 8,
-          "temperatureMean": 20.6,
+          "temperatureMean": 20.7,
           "temperatureMax": 26.1,
-          "temperatureMin": 15.2,
+          "temperatureMin": 15.3,
           "precipitation": 41.1
         },
         {
           "month": 9,
           "temperatureMean": 15.8,
-          "temperatureMax": 19.7,
-          "temperatureMin": 12.0,
+          "temperatureMax": 19.8,
+          "temperatureMin": 12.1,
           "precipitation": 149.1
         },
         {
           "month": 10,
-          "temperatureMean": 14.5,
-          "temperatureMax": 18.4,
-          "temperatureMin": 11.1,
+          "temperatureMean": 14.6,
+          "temperatureMax": 18.5,
+          "temperatureMin": 11.2,
           "precipitation": 150.2
         },
         {
           "month": 11,
-          "temperatureMean": 10.6,
-          "temperatureMax": 14.6,
-          "temperatureMin": 7.5,
+          "temperatureMean": 10.7,
+          "temperatureMax": 14.7,
+          "temperatureMin": 7.6,
           "precipitation": 48.5
         },
         {
           "month": 12,
           "temperatureMean": 6.8,
-          "temperatureMax": 9.8,
-          "temperatureMin": 3.7,
+          "temperatureMax": 9.9,
+          "temperatureMin": 3.8,
           "precipitation": 56.7
         }
       ]
@@ -1087,81 +1087,81 @@
       "daysAvailable": 365,
       "temperatureMean": 13.6,
       "precipitation": 911.1,
-      "sunshineHours": 3203.1,
-      "evapotranspiration": 978.1,
-      "frostDays": 25,
+      "sunshineHours": 3158.1,
+      "evapotranspiration": 980.0,
+      "frostDays": 24,
       "hotDays": 29,
       "tropicalNights": 10,
-      "heatingDegreeDays": 2007.0,
+      "heatingDegreeDays": 1986.0,
       "monthly": [
         {
           "month": 1,
-          "temperatureMean": 6.0,
-          "temperatureMax": 9.5,
-          "temperatureMin": 2.7,
+          "temperatureMean": 6.1,
+          "temperatureMax": 9.6,
+          "temperatureMin": 2.8,
           "precipitation": 204.1
         },
         {
           "month": 2,
-          "temperatureMean": 7.1,
+          "temperatureMean": 7.2,
           "temperatureMax": 11.7,
-          "temperatureMin": 3.3,
+          "temperatureMin": 3.4,
           "precipitation": 56.0
         },
         {
           "month": 3,
-          "temperatureMean": 9.0,
-          "temperatureMax": 13.5,
+          "temperatureMean": 9.1,
+          "temperatureMax": 13.6,
           "temperatureMin": 5.1,
           "precipitation": 45.6
         },
         {
           "month": 4,
-          "temperatureMean": 12.8,
+          "temperatureMean": 12.9,
           "temperatureMax": 17.6,
-          "temperatureMin": 8.4,
+          "temperatureMin": 8.5,
           "precipitation": 85.9
         },
         {
           "month": 5,
-          "temperatureMean": 15.3,
-          "temperatureMax": 20.3,
-          "temperatureMin": 10.6,
+          "temperatureMean": 15.4,
+          "temperatureMax": 20.4,
+          "temperatureMin": 10.7,
           "precipitation": 35.5
         },
         {
           "month": 6,
-          "temperatureMean": 21.5,
-          "temperatureMax": 27.0,
-          "temperatureMin": 15.8,
+          "temperatureMean": 21.6,
+          "temperatureMax": 27.1,
+          "temperatureMin": 15.9,
           "precipitation": 24.0
         },
         {
           "month": 7,
           "temperatureMean": 21.5,
-          "temperatureMax": 26.5,
-          "temperatureMin": 16.2,
+          "temperatureMax": 26.6,
+          "temperatureMin": 16.3,
           "precipitation": 43.5
         },
         {
           "month": 8,
-          "temperatureMean": 22.3,
+          "temperatureMean": 22.4,
           "temperatureMax": 28.3,
-          "temperatureMin": 16.5,
+          "temperatureMin": 16.6,
           "precipitation": 63.3
         },
         {
           "month": 9,
-          "temperatureMean": 16.2,
-          "temperatureMax": 20.7,
-          "temperatureMin": 12.1,
+          "temperatureMean": 16.3,
+          "temperatureMax": 20.8,
+          "temperatureMin": 12.2,
           "precipitation": 80.1
         },
         {
           "month": 10,
-          "temperatureMean": 13.4,
+          "temperatureMean": 13.5,
           "temperatureMax": 17.9,
-          "temperatureMin": 9.7,
+          "temperatureMin": 9.8,
           "precipitation": 106.0
         },
         {
@@ -1173,7 +1173,7 @@
         },
         {
           "month": 12,
-          "temperatureMean": 7.2,
+          "temperatureMean": 7.3,
           "temperatureMax": 10.3,
           "temperatureMin": 4.6,
           "precipitation": 62.8
@@ -1183,7 +1183,7 @@
   ],
   "records": {
     "highestTemperature": {
-      "value": 39.6,
+      "value": 39.7,
       "date": "2026-06-23",
       "estimated": true
     },
