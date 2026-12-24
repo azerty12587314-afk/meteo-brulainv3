@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T12:32:13.346710+00:00",
+  "generatedAt": "2026-12-24T12:41:20.333019+00:00",
   "source": {
     "name": "Open-Meteo Historical Weather API",
     "model": "best_match",
-    "archiveEnd": "2026-12-16"
+    "archiveEnd": "2026-12-17"
   },
   "location": {
     "name": "Brûlain",
@@ -103,15 +103,15 @@
   },
   "currentYear": {
     "year": 2026,
-    "daysAvailable": 350,
-    "temperatureMean": 15.4,
-    "precipitation": 775.6,
+    "daysAvailable": 351,
+    "temperatureMean": 15.3,
+    "precipitation": 779.1,
     "sunshineHours": 3223.1,
-    "evapotranspiration": 1075.5,
+    "evapotranspiration": 1075.8,
     "frostDays": 9,
     "hotDays": 53,
     "tropicalNights": 25,
-    "heatingDegreeDays": 1614.0,
+    "heatingDegreeDays": 1622.0,
     "monthly": [
       {
         "month": 1,
@@ -192,10 +192,10 @@
       },
       {
         "month": 12,
-        "temperatureMean": 7.3,
-        "temperatureMax": 9.9,
-        "temperatureMin": 5.1,
-        "precipitation": 10.9
+        "temperatureMean": 7.4,
+        "temperatureMax": 10.0,
+        "temperatureMin": 5.3,
+        "precipitation": 14.4
       }
     ]
   },
