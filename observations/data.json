@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:24:00.016740+00:00",
+  "generatedAt": "2027-01-02T03:05:10.540618+00:00",
   "location": {
     "name": "Brûlain",
     "latitude": 46.2006,
@@ -9,13 +9,13 @@
   },
   "air": {
     "current": {
-      "time": "2027-01-01T23:00",
+      "time": "2027-01-02T04:00",
       "interval": 3600,
-      "european_aqi": 23,
-      "pm10": 14.4,
-      "pm2_5": 3.2,
-      "nitrogen_dioxide": 1.7,
-      "ozone": 65.0,
+      "european_aqi": 19,
+      "pm10": 14.1,
+      "pm2_5": 4.0,
+      "nitrogen_dioxide": 2.3,
+      "ozone": 50.0,
       "uv_index": 0.0,
       "grass_pollen": 0.0,
       "birch_pollen": 0.0,
@@ -40,11 +40,6 @@
     },
     "hourly": {
       "time": [
-        "2027-01-01T23:00",
-        "2027-01-02T00:00",
-        "2027-01-02T01:00",
-        "2027-01-02T02:00",
-        "2027-01-02T03:00",
         "2027-01-02T04:00",
         "2027-01-02T05:00",
         "2027-01-02T06:00",
@@ -87,14 +82,14 @@
         "2027-01-03T19:00",
         "2027-01-03T20:00",
         "2027-01-03T21:00",
-        "2027-01-03T22:00"
+        "2027-01-03T22:00",
+        "2027-01-03T23:00",
+        "2027-01-04T00:00",
+        "2027-01-04T01:00",
+        "2027-01-04T02:00",
+        "2027-01-04T03:00"
       ],
       "european_aqi": [
-        23,
-        22,
-        21,
-        19,
-        19,
         19,
         16,
         16,
@@ -137,14 +132,14 @@
         19,
         21,
         22,
-        21
+        21,
+        20,
+        17,
+        16,
+        15,
+        15
       ],
       "pm10": [
-        14.4,
-        14.4,
-        14.4,
-        14.4,
-        14.4,
         14.1,
         12.3,
         11.0,
@@ -187,14 +182,14 @@
         7.9,
         8.3,
         8.3,
-        7.4
+        7.4,
+        7.4,
+        6.3,
+        6.3,
+        6.0,
+        5.7
       ],
       "pm2_5": [
-        3.2,
-        3.3,
-        3.5,
-        3.6,
-        3.8,
         4.0,
         3.9,
         3.9,
@@ -237,14 +232,14 @@
         4.7,
         5.3,
         5.8,
-        5.7
+        5.7,
+        5.2,
+        4.3,
+        3.9,
+        3.8,
+        3.7
       ],
       "nitrogen_dioxide": [
-        1.7,
-        1.8,
-        1.9,
-        2.0,
-        2.2,
         2.3,
         2.2,
         2.3,
@@ -287,14 +282,14 @@
         4.0,
         5.1,
         5.4,
-        4.9
+        4.9,
+        4.7,
+        4.4,
+        3.9,
+        3.4,
+        2.9
       ],
       "ozone": [
-        65.0,
-        64.0,
-        61.0,
-        57.0,
-        55.0,
         50.0,
         47.0,
         44.0,
@@ -337,14 +332,14 @@
         45.0,
         42.0,
         42.0,
-        43.0
+        43.0,
+        41.0,
+        41.0,
+        40.0,
+        41.0,
+        42.0
       ],
       "uv_index": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -382,6 +377,11 @@
         0.55,
         0.35,
         0.15,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -664,8 +664,8 @@
       "distanceKm": 12.606011297076101,
       "reading": {
         "quantity": "H",
-        "date": "2027-01-01T22:00:00Z",
-        "value": 314.0
+        "date": "2027-01-02T02:40:00Z",
+        "value": 321.0
       }
     },
     {
@@ -676,8 +676,8 @@
       "distanceKm": 13.23720501845931,
       "reading": {
         "quantity": "H",
-        "date": "2027-01-01T22:00:00Z",
-        "value": 367.0
+        "date": "2027-01-02T02:00:00Z",
+        "value": 397.0
       }
     },
     {
@@ -696,8 +696,8 @@
       "distanceKm": 17.95353967455004,
       "reading": {
         "quantity": "H",
-        "date": "2027-01-01T22:00:00Z",
-        "value": 12052.0
+        "date": "2027-01-02T02:40:00Z",
+        "value": 12057.0
       }
     },
     {
@@ -737,149 +737,147 @@
     {
       "icaoId": "LFBI",
       "name": "Poitiers–Biard",
-      "reportTime": "2027-01-01T22:00:00.000Z",
-      "temp": 7,
-      "dewp": 5,
+      "reportTime": "2027-01-02T03:00:00.000Z",
+      "temp": 6,
+      "dewp": 6,
       "wdir": 230,
-      "wspd": 7,
+      "wspd": 3,
       "visib": "6+",
-      "altim": 999,
-      "rawOb": "METAR LFBI 012200Z AUTO 23007KT 9999 FEW031 SCT069 OVC110 07/05 Q0999"
+      "altim": 997,
+      "rawOb": "METAR LFBI 020300Z AUTO 23003KT 9999 FEW019 OVC063 OVC110 06/06 Q0997"
     },
     {
       "icaoId": "LFBH",
       "name": "La Rochelle–Île de Ré",
-      "reportTime": "2027-01-01T22:00:00.000Z",
-      "temp": 9,
+      "reportTime": "2027-01-02T03:00:00.000Z",
+      "temp": 8,
+      "dewp": 8,
+      "wdir": 200,
+      "wspd": 3,
+      "visib": "6+",
+      "altim": 998,
+      "rawOb": "METAR LFBH 020300Z AUTO 20003KT 9999 -RA FEW041 BKN046 OVC052 08/08 Q0998"
+    },
+    {
+      "icaoId": "LFBH",
+      "name": "La Rochelle–Île de Ré",
+      "reportTime": "2027-01-02T02:30:00.000Z",
+      "temp": 8,
+      "dewp": 7,
+      "wdir": 260,
+      "wspd": 3,
+      "visib": "6+",
+      "altim": 998,
+      "rawOb": "METAR LFBH 020230Z AUTO 26003KT 9999 -RA FEW039 OVC051 08/07 Q0998"
+    },
+    {
+      "icaoId": "LFBI",
+      "name": "Poitiers–Biard",
+      "reportTime": "2027-01-02T02:30:00.000Z",
+      "temp": 7,
+      "dewp": 6,
+      "wdir": 210,
+      "wspd": 3,
+      "visib": "6+",
+      "altim": 998,
+      "rawOb": "METAR LFBI 020230Z AUTO 21003KT 9999 -RA BKN009 OVC022 OVC051 07/06 Q0998"
+    },
+    {
+      "icaoId": "LFBH",
+      "name": "La Rochelle–Île de Ré",
+      "reportTime": "2027-01-02T02:00:00.000Z",
+      "temp": 8,
+      "dewp": 8,
+      "wdir": "VRB",
+      "wspd": 2,
+      "visib": 4.97,
+      "altim": 998,
+      "rawOb": "METAR LFBH 020200Z AUTO VRB02KT 8000 -RA FEW011 SCT035 OVC046 08/08 Q0998 RERA"
+    },
+    {
+      "icaoId": "LFBI",
+      "name": "Poitiers–Biard",
+      "reportTime": "2027-01-02T02:00:00.000Z",
+      "temp": 7,
+      "dewp": 6,
+      "wdir": 220,
+      "wspd": 4,
+      "visib": "6+",
+      "altim": 998,
+      "rawOb": "METAR LFBI 020200Z AUTO 22004KT 9999 BKN022 OVC029 07/06 Q0998"
+    },
+    {
+      "icaoId": "LFBH",
+      "name": "La Rochelle–Île de Ré",
+      "reportTime": "2027-01-02T01:30:00.000Z",
+      "temp": 8,
       "dewp": 8,
       "wdir": 290,
-      "wspd": 13,
+      "wspd": 4,
+      "visib": 4.97,
+      "altim": 998,
+      "rawOb": "METAR LFBH 020130Z AUTO 29004KT 8000 RA BKN016 OVC026 OVC046 08/08 Q0998"
+    },
+    {
+      "icaoId": "LFBI",
+      "name": "Poitiers–Biard",
+      "reportTime": "2027-01-02T01:30:00.000Z",
+      "temp": 7,
+      "dewp": 6,
+      "wdir": 210,
+      "wspd": 5,
       "visib": "6+",
-      "altim": 1000,
-      "rawOb": "METAR LFBH 012200Z AUTO 29013KT 9999 -RA FEW010/// BKN046/// OVC053/// ///TCU 09/08 Q1000 RERA"
+      "altim": 998,
+      "rawOb": "METAR LFBI 020130Z AUTO 21005KT 9999 OVC032 OVC042 OVC064 07/06 Q0998"
     },
     {
       "icaoId": "LFBH",
       "name": "La Rochelle–Île de Ré",
-      "reportTime": "2027-01-01T21:30:00.000Z",
-      "temp": 9,
+      "reportTime": "2027-01-02T01:00:00.000Z",
+      "temp": 8,
       "dewp": 8,
-      "wdir": 280,
-      "wspd": 14,
-      "visib": 5.59,
-      "altim": 1001,
-      "rawOb": "METAR LFBH 012130Z AUTO 28014KT 9000 -RA FEW019/// OVC051/// ///TCU 09/08 Q1001"
-    },
-    {
-      "icaoId": "LFBI",
-      "name": "Poitiers–Biard",
-      "reportTime": "2027-01-01T21:30:00.000Z",
-      "temp": 8,
-      "dewp": 5,
-      "wdir": 240,
-      "wspd": 7,
-      "visib": "6+",
-      "altim": 1000,
-      "rawOb": "METAR LFBI 012130Z AUTO 24007KT 9999 FEW027 OVC110 08/05 Q1000"
-    },
-    {
-      "icaoId": "LFBH",
-      "name": "La Rochelle–Île de Ré",
-      "reportTime": "2027-01-01T21:00:00.000Z",
-      "temp": 10,
-      "dewp": 9,
-      "wdir": 270,
-      "wspd": 11,
-      "visib": 5.59,
-      "altim": 1001,
-      "rawOb": "METAR LFBH 012100Z AUTO 27011KT 9000 -RA SCT033 BKN040 BKN049 10/09 Q1001"
-    },
-    {
-      "icaoId": "LFBI",
-      "name": "Poitiers–Biard",
-      "reportTime": "2027-01-01T21:00:00.000Z",
-      "temp": 8,
-      "dewp": 5,
       "wdir": 250,
-      "wspd": 7,
-      "visib": "6+",
-      "altim": 1000,
-      "rawOb": "METAR LFBI 012100Z AUTO 25007KT CAVOK 08/05 Q1000"
-    },
-    {
-      "icaoId": "LFBI",
-      "name": "Poitiers–Biard",
-      "reportTime": "2027-01-01T20:30:00.000Z",
-      "temp": 8,
-      "dewp": 5,
-      "wdir": 250,
-      "wspd": 10,
-      "visib": "6+",
-      "altim": 1000,
-      "rawOb": "METAR LFBI 012030Z AUTO 25010KT CAVOK 08/05 Q1000"
-    },
-    {
-      "icaoId": "LFBH",
-      "name": "La Rochelle–Île de Ré",
-      "reportTime": "2027-01-01T20:30:00.000Z",
-      "temp": 10,
-      "dewp": 8,
-      "wdir": 280,
-      "wspd": 15,
+      "wspd": 3,
       "visib": 5.59,
-      "altim": 1001,
-      "rawOb": "METAR LFBH 012030Z AUTO 28015KT 9000 -RA FEW015/// SCT030/// BKN036/// ///TCU 10/08 Q1001"
+      "altim": 998,
+      "rawOb": "METAR LFBH 020100Z AUTO 25003KT 9000 -RA BKN049/// OVC058/// ///TCU 08/08 Q0998"
+    },
+    {
+      "icaoId": "LFBI",
+      "name": "Poitiers–Biard",
+      "reportTime": "2027-01-02T01:00:00.000Z",
+      "temp": 7,
+      "dewp": 6,
+      "wdir": 210,
+      "wspd": 6,
+      "visib": "6+",
+      "altim": 998,
+      "rawOb": "METAR LFBI 020100Z AUTO 21006KT 9999 OVC038 OVC065 07/06 Q0998"
+    },
+    {
+      "icaoId": "LFBI",
+      "name": "Poitiers–Biard",
+      "reportTime": "2027-01-02T00:30:00.000Z",
+      "temp": 7,
+      "dewp": 6,
+      "wdir": 210,
+      "wspd": 6,
+      "visib": "6+",
+      "altim": 998,
+      "rawOb": "METAR LFBI 020030Z AUTO 21006KT 9999 OVC038 07/06 Q0998"
     },
     {
       "icaoId": "LFBH",
       "name": "La Rochelle–Île de Ré",
-      "reportTime": "2027-01-01T20:00:00.000Z",
-      "temp": 10,
+      "reportTime": "2027-01-02T00:30:00.000Z",
+      "temp": 8,
       "dewp": 8,
-      "wdir": 270,
-      "wspd": 8,
-      "visib": "6+",
-      "altim": 1001,
-      "rawOb": "METAR LFBH 012000Z AUTO 27008KT 9999 -RA BKN027 BKN035 OVC048 10/08 Q1001"
-    },
-    {
-      "icaoId": "LFBI",
-      "name": "Poitiers–Biard",
-      "reportTime": "2027-01-01T20:00:00.000Z",
-      "temp": 9,
-      "dewp": 5,
-      "wdir": 260,
-      "wspd": 11,
-      "visib": "6+",
-      "altim": 1000,
-      "rawOb": "METAR LFBI 012000Z AUTO 26011KT CAVOK 09/05 Q1000"
-    },
-    {
-      "icaoId": "LFBI",
-      "name": "Poitiers–Biard",
-      "reportTime": "2027-01-01T19:30:00.000Z",
-      "temp": 9,
-      "dewp": 5,
-      "wdir": 270,
-      "wspd": 10,
-      "visib": "6+",
+      "wdir": 230,
+      "wspd": 4,
+      "visib": 5.59,
       "altim": 999,
-      "rawOb": "METAR LFBI 011930Z AUTO 27010KT CAVOK 09/05 Q0999"
-    },
-    {
-      "icaoId": "LFBH",
-      "name": "La Rochelle–Île de Ré",
-      "reportTime": "2027-01-01T19:30:00.000Z",
-      "temp": 10,
-      "dewp": 8,
-      "wdir": 280,
-      "wspd": 8,
-      "visib": "6+",
-      "altim": 1001,
-      "rawOb": "METAR LFBH 011930Z AUTO 28008KT 250V310 9999 -RA BKN021 BKN027 OVC035 10/08 Q1001"
+      "rawOb": "METAR LFBH 020030Z AUTO 23004KT 9000 -RA FEW029/// SCT038/// OVC050/// ///TCU 08/08 Q0999 RERA"
     }
   ],
-  "errors": [
-    "weather: HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=46.2006&longitude=-0.3194&timezone=Europe%2FParis&forecast_days=10&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cweather_code%2Ccloud_cover%2Csurface_pressure%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation_probability%2Cprecipitation%2Cweather_code%2Ccloud_cover%2Csurface_pressure%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Ccape&daily=weather_code%2Ctemperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Cprecipitation_sum%2Cwind_gusts_10m_max%2Csunrise%2Csunset%2Cuv_index_max"
-  ]
+  "errors": []
 }
